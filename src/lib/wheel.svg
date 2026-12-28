@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="rim">
+      <stop offset=".745" stop-color="#060708"/>
+      <stop offset=".764" stop-color="#111318"/>
+      <stop offset=".787" stop-color="#161a20"/>
+      <stop offset=".8" stop-color="#242931"/>
+      <stop offset=".84" stop-color="#15171c"/>
+      <stop offset=".9" stop-color="#24272c"/>
+      <stop offset=".959" stop-color="#40454d"/>
+      <stop offset=".98" stop-color="#333841"/>
+      <stop offset=".995" stop-color="#101216"/>
+      <stop offset="1" stop-color="#050608"/>
+    </radialGradient>
+    <linearGradient id="light" x2=".18" y2="1">
+      <stop stop-color="#e1efff" stop-opacity=".45"/>
+      <stop offset=".1" stop-color="#adcaf1" stop-opacity=".12"/>
+      <stop offset=".31" stop-color="#141822" stop-opacity=".1"/>
+      <stop offset=".6" stop-color="#080b0f" stop-opacity=".25"/>
+      <stop offset=".86" stop-color="#06070a" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#020304" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".15" y2="1">
+      <stop stop-color="#dcf1ff"/><stop offset=".22" stop-color="#69717f"/>
+      <stop offset=".43" stop-color="#21232b"/><stop offset=".7" stop-color="#07090d"/><stop offset="1" stop-color="#495361"/>
+    </linearGradient>
+    <linearGradient id="paddle">
+      <stop stop-color="#f8fdff"/><stop offset=".03" stop-color="#727883"/><stop offset=".2" stop-color="#a5abb4"/>
+      <stop offset=".47" stop-color="#f0f3f5"/><stop offset=".68" stop-color="#bbc0c6"/><stop offset="1" stop-color="#545963"/>
+    </linearGradient>
+    <linearGradient id="stripe" x2="0" y2="1">
+      <stop stop-color="#7f8794"/><stop offset=".05" stop-color="#fff"/><stop offset=".25" stop-color="#cbd5e1"/>
+      <stop offset=".6" stop-color="#e4eaf1"/><stop offset=".84" stop-color="#9299a1"/><stop offset=".98" stop-color="#454a53"/>
+    </linearGradient>
+    <linearGradient id="aluminum" x1=".1" y1="0" x2=".7" y2="1">
+      <stop stop-color="#696f78"/><stop offset=".24" stop-color="#3f444c"/><stop offset=".47" stop-color="#191b20"/>
+      <stop offset=".66" stop-color="#353942"/><stop offset=".82" stop-color="#212329"/><stop offset="1" stop-color="#101218"/>
+    </linearGradient>
+    <linearGradient id="console" x2=".23" y2="1">
+      <stop stop-color="#42454b"/><stop offset=".27" stop-color="#20232a"/><stop offset=".42" stop-color="#1c1f23"/>
+      <stop offset=".83" stop-color="#121317"/><stop offset="1" stop-color="#343941"/>
+    </linearGradient>
+    <radialGradient id="cap" cx=".42" cy=".14" r=".9">
+      <stop stop-color="#30343b"/><stop offset=".56" stop-color="#15171c"/><stop offset=".96" stop-color="#0a0c10"/><stop offset="1" stop-color="#1f2229"/>
+    </radialGradient>
+    <linearGradient id="chrome" x2=".95" y2="1">
+      <stop stop-color="white"/><stop offset=".3" stop-color="#cdd4df"/><stop offset=".53" stop-color="#707b8d"/>
+      <stop offset=".61" stop-color="#e4edf9"/><stop offset=".83" stop-color="#c3cbd6"/><stop offset="1" stop-color="#535e6c"/>
+    </linearGradient>
+    <pattern id="vents" width="5" height="9" patternUnits="userSpaceOnUse">
+      <path stroke="#a1a9b2" stroke-opacity=".42" stroke-linecap="round" stroke-width="1.55" d="M1 2.6h.01m2.49 4.5h.01"/>
+      <path stroke="#030408" stroke-linecap="round" stroke-width="1.65" d="M1 2h.01m2.49 4.5h.01"/>
+    </pattern>
+    <pattern id="brush" width="6" height="3.7" patternUnits="userSpaceOnUse">
+      <path stroke="#f5fcff" stroke-opacity=".12" stroke-width=".45" d="M0 1H6M0 3.1H6"/>
+      <path stroke="#030406" stroke-opacity=".4" stroke-width=".45" d="M0 1.65H6M0 2.6H6"/>
+    </pattern>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <mask id="leather">
+      <circle cx="200" cy="200" r="163" stroke="white" stroke-width="44" fill="none"/>
+    </mask>
+    <g id="side">
+      <path fill="url(#paddle)" stroke="#0d0f14" stroke-width="2" d="M76 96q0-5 6-5l15 2q9 1 13 11l10 31 18 13-26 129-15 17q-11 7-20 2l-5-32z"/>
+      <path fill="none" stroke="#fff" stroke-opacity=".68" d="M79 93l17 2q9 0 12 9l10 32m-5 136-15 17q-6 6-18 5"/>
+      <path fill="url(#brush)" d="M79 94l23 4 17 39-11 140-19 19H74Z"/>
+      <path stroke="#424952" stroke-width="2" d="M89 106h10"/>
+      <path fill="url(#console)" stroke="#07090c" stroke-width="4" d="M44 160q16-24 53-26l41 2 36 25 22 80-45 21-72 9-32-19z"/>
+      <path fill="none" stroke="#717781" stroke-width="1.5" d="M63 151q6-12 32-16l42 2 28 20"/>
+      <path fill="url(#console)" stroke="#06080c" stroke-width="2.4" d="M103 138l34 1 26 21-7 61-26 13-19 21-38 2-14-17-4-76 11-11z"/>
+      <path stroke="#555a65" fill="none" d="M60 160l42-21 35 1 16 13m-71 96 28 3 14-15"/>
+      <path fill="#06080b" d="M54 155l15-4 7 19-3 51-13 20H42z"/>
+      <circle cx="92" cy="238" r="15.5" fill="url(#edge)"/>
+      <circle cx="92" cy="238" r="14.5" fill="#040508"/>
+    </g>
+    <path id="face" d="M75 205l29-2q28-1 31-15l5-24 17-16 18-4h50l18 4 17 16 5 24q3 14 31 15l29 2v14h-39q-15 0-26 11l-27 30q-9 10-10 26v65h-46v-65q-1-16-10-26l-27-30q-11-11-26-11H75Z"/>
+    <g id="grip">
+      <path fill="url(#console)" stroke="#080a0d" stroke-width="2" d="M58 118q6 14 13 18l8 22q-5 20-6 52l-14 31-18-21Z"/>
+      <path fill="none" stroke="#4e525a" stroke-width="1.2" d="M63 130l11 27-5 31"/>
+      <path fill="url(#vents)" opacity=".78" d="M96 50A183 183 0 0 0 45 298l36-24a140 140 0 0 1 38-188Z"/>
+      <path fill="none" stroke="#020307" stroke-opacity=".7" stroke-width="2.2" d="M95 49l25 36M45 298l37-24M141 375l15-42"/>
+      <path fill="none" stroke="#9297a2" stroke-opacity=".4" stroke-width="1" d="M97 49l25 36M44 296l36-24M143 375l15-42"/>
+    </g>
+    <g id="bolt">
+      <circle r="6.5" fill="#030507" stroke="#555962" stroke-width=".9"/>
+      <circle r="5.1" fill="url(#aluminum)" stroke="url(#chrome)" stroke-width=".6"/>
+      <path fill="#040608" d="M0-3.6l3.1 1.8v3.6L0 3.6l-3.1-1.8v-3.6Z"/>
+    </g>
+  </defs>
+
+  <!-- Borboletas e comandos laterais -->
+  <use xlink:href="#side"/><use xlink:href="#side" transform="translate(400) scale(-1 1)"/>
+  <path stroke="#424952" stroke-width="2" d="M306 101v10"/>
+  <use xlink:href="#face" fill="url(#aluminum)" stroke="#040609" stroke-width="4"/>
+  <use xlink:href="#face" fill="url(#brush)" stroke="url(#edge)" stroke-width="1.4"/>
+  <path d="M181 263l6 7v68h-6zm38 0-6 7v68h6z" fill="#080a0d" stroke="#3c4149"/>
+  <path fill="#06080c" stroke="#3a414a" d="M190 274h20l4 22v40h-28v-40z"/>
+  <circle cx="200" cy="300" r="15" fill="url(#edge)" stroke="#06070b" stroke-width="2"/>
+
+  <!-- Aro, costura e faixa de centro -->
+  <circle cx="200" cy="200" r="164" stroke="#07090b" stroke-width="47" fill="none"/>
+  <use xlink:href="#grip"/><use xlink:href="#grip" transform="translate(400) scale(-1 1)"/>
+  <g mask="url(#leather)">
+    <circle cx="200" cy="200" r="185" fill="url(#rim)"/>
+    <circle cx="200" cy="200" r="185" fill="url(#light)"/>
+    <use xlink:href="#grip"/><use xlink:href="#grip" transform="translate(400) scale(-1 1)"/>
+    <rect width="400" height="400" filter="url(#grain)" opacity=".27" style="mix-blend-mode:soft-light"/>
+    <circle cx="200" cy="200" r="147" fill="none" stroke="#07080a" stroke-width="4"/>
+    <circle cx="200" cy="200" r="147" fill="none" stroke="#747c88" stroke-width="2.7" stroke-dasharray="2.1 4.7" opacity=".7"/>
+    <circle cx="200" cy="200" r="149" fill="none" stroke="#515762" stroke-width=".75"/>
+    <path fill="url(#stripe)" stroke="#0b0d12" stroke-width="1.2" d="M190 14h20l-3 45h-14z"/>
+  </g>
+  <circle cx="200" cy="200" r="185" fill="none" stroke="url(#edge)" stroke-width="1.15"/>
+
+  <!-- Direcional e cubo de alumínio -->
+  <circle cx="108" cy="173" r="29" fill="url(#edge)"/>
+  <circle cx="108" cy="173" r="28" fill="#060709"/>
+  <circle cx="108" cy="173" r="25" fill="url(#cap)" stroke="#363a40"/>
+  <path fill="url(#console)" stroke="url(#chrome)" stroke-width=".8" stroke-linejoin="round" d="M101 150h14v16h16v14h-16v16h-14v-16H85v-14h16z"/>
+  <path fill="none" stroke="#050609" stroke-width="1.5" d="M102 166l12 14m-12 0 12-14"/>
+  <circle cx="200" cy="206" r="62" fill="#050608" stroke="#08090b" stroke-width="3"/>
+  <circle cx="200" cy="206" r="60" fill="url(#aluminum)" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="200" cy="206" r="58" fill="url(#brush)" stroke="#1d2026" stroke-width="1"/>
+  <use xlink:href="#bolt" x="200" y="158"/><use xlink:href="#bolt" x="200" y="254"/>
+  <use xlink:href="#bolt" x="158.4" y="182"/><use xlink:href="#bolt" x="241.6" y="182"/>
+  <use xlink:href="#bolt" x="158.4" y="230"/><use xlink:href="#bolt" x="241.6" y="230"/>
+  <circle cx="200" cy="206" r="37" fill="#030405" stroke="#666d78" stroke-width=".9"/>
+  <circle cx="200" cy="206" r="34.5" fill="url(#cap)" stroke="url(#edge)" stroke-width="1.5"/>
+  <path fill="url(#chrome)" d="M200 186a20 20 0 1 0 0 40v-8a12 12 0 0 1 0-24zm-2 16v8h13a12 12 0 0 1-7 7v8a20 20 0 0 0 15.6-23z"/>
+</svg>
